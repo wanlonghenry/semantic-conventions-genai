@@ -43,7 +43,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "azure-ai-projects", specifier = "==2.12.0" },
+    { name = "azure-ai-projects", specifier = "==2.12.1" },
     { name = "azure-identity", specifier = "==1.27.1" },
     { name = "genai-reference-shared", editable = "../../shared" },
     { name = "httpx" },
@@ -51,7 +51,7 @@ requires-dist = [
 
 [[package]]
 name = "azure-ai-projects"
-version = "2.12.0"
+version = "2.12.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "azure-core" },
@@ -61,9 +61,9 @@ dependencies = [
     { name = "openai" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/51/4d/cbbf6a1b5cae5777d832ee78ac038eaf43ad0dfd75926e3b41b8b344d56e/azure_ai_projects-2.12.0.tar.gz", hash = "sha256:8ca7f40649a955ccf19d47680aa7aad7c28742fcf50a51624cb4e0028037987a", size = 1420004, upload-time = "2026-12-10T21:41:43.194Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/7f/bffcef0672bb0882a2e9f15429db7e0dbefa9e6d0d9dac6623a2bd848869/azure_ai_projects-2.12.1.tar.gz", hash = "sha256:b763aa45385156b088913367348aef587b01b43da673f08b0926b583d036df4e", size = 1428819, upload-time = "2026-12-16T22:25:33.813Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/78/d1/a7b03d9644e03ac201d15607a77e0a787b2a9be93fa7b62b3f9fe2065b03/azure_ai_projects-2.12.0-py3-none-any.whl", hash = "sha256:cf3979e8c19e95e91e138b162425c665bd579fdb848f6029d51c6a96bac3833e", size = 705262, upload-time = "2026-12-10T21:41:45.452Z" },
+    { url = "https://files.pythonhosted.org/packages/74/b0/225ec799fcbd5cb067be0379683cf35bf9edcca6c570dfb26796b83c3c55/azure_ai_projects-2.12.1-py3-none-any.whl", hash = "sha256:3aff7d9be4bec91ab935ec4c3804a598d990daecbea1363fe296267fc7badc7d", size = 706036, upload-time = "2026-12-16T22:25:35.793Z" },
 ]
 
 [[package]]
